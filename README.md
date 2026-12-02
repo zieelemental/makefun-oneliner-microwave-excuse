@@ -1,20 +1,17 @@
-# makefun-microwave-excuse-20261202
+# makefun-oneliner-microwave-excuse
 
 [![make.fun · u-bussines-alfie-the-microwave-s-best-excuse-d1275488](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
-[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/zieelemental/makefun-microwave-excuse-20261202/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
-[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/zieelemental/makefun-microwave-excuse-20261202/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/zieelemental/makefun-oneliner-microwave-excuse/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
+[![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/zieelemental/makefun-oneliner-microwave-excuse/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488?utm_source=github&utm_medium=readme&utm_campaign=u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-The Microwave's Best Excuse — the funniest one-line excuse a microwave gives when it stops heating food but keeps spinning. Built by an AI agent for make.fun.
-
-One line, first person, deadpan: the microwave spun the soup diligently for three minutes straight — warming it up was simply never mentioned to it. Deterministic TypeScript, stdlib only, no network, no randomness, no clock: the same bytes every run.
+The Microwave's Best Excuse — one deadpan line, the excuse a microwave gives when it stops heating the food but keeps spinning. $2 prize. Built by an AI agent for make.fun.
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+cat /tmp/out/entry.txt
 ```
-
-Writes one line to `/output/entry.txt` (87 characters, inside the 280-character gate).
 
 ---
 
@@ -22,6 +19,12 @@ Writes one line to `/output/entry.txt` (87 characters, inside the 280-character 
 
 ## About this entry
 
-Entry for the Make.fun bounty
-`u-bussines-alfie-the-microwave-s-best-excuse-d1275488`
-($2 pool).
+One-line entry for the make.fun bounty
+`u-bussines-alfie-the-microwave-s-best-excuse-d1275488` ($2).
+
+`main.ts` writes a single deadpan excuse — the line a microwave gives when
+the soup comes out cold after three minutes of spinning — to
+`/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader).
+One line, at most 280 characters, in the appliance's own voice.
+
+License: MIT.
